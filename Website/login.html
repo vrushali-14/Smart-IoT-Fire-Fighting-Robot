@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controller Login | Smart Fire Guard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">🔥 SMART FIRE GUARD</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="requester.html">Report Fire</a>
+        </nav>
+    </header>
+
+    <div class="box">
+        <h1>Controller Login</h1>
+        <p>Sign in with your authorized controller account.</p>
+
+        <form id="loginForm">
+            <label for="email">Email Address</label><br>
+            <input type="email" id="email"
+                   placeholder="Enter controller email"
+                   required style="width:100%">
+
+            <br><br>
+
+            <label for="password">Password</label><br>
+            <input type="password" id="password"
+                   placeholder="Enter password"
+                   required style="width:100%">
+
+            <br><br>
+
+            <button type="submit" id="loginButton">
+                LOGIN
+            </button>
+
+            <p id="loginMessage" role="status"></p>
+        </form>
+    </div>
+
+    <script type="module" src="login.js"></script>
+</body>
+</html>
