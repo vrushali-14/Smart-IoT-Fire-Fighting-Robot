@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Fire Request | Smart Fire Guard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">🔥 SMART FIRE GUARD</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="requester.html">Report Fire</a>
+            <a href="tracking.html">Track Request</a>
+        </nav>
+    </header>
+
+    <div class="box">
+        <h1>Track Your Fire Request</h1>
+        <p>Enter the Request ID received after reporting a fire.</p>
+
+        <br>
+
+        <input
+            type="text"
+            id="requestId"
+            placeholder="Enter Request ID"
+            style="width: 90%; padding: 12px;"
+        >
+
+        <br><br>
+
+        <button onclick="trackRequest()">TRACK REQUEST</button>
+
+        <div id="result" style="margin-top: 25px;"></div>
+        <h2>📍 Fire Location on Map</h2>
+        <div id="trackingMap"></div>
+    </div>
+
+    <script type="module" src="tracking.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</body>
+</html>
