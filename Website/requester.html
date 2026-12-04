@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Fire</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+
+<body>
+    <h1>🚨 Report a Fire</h1>
+
+    <div class="box">
+        <h2>Fire Location</h2>
+
+        <p id="locationStatus">Location not selected</p>
+
+        <button onclick="getMyLocation()">
+            📍 Use My Current Location
+        </button>
+
+        <p>OR select location on map</p>
+
+        <button onclick="selectLocation()">
+            🗺️ Select Fire Location
+        </button>
+
+        <div id="map"></div>
+
+        <br>
+
+        <label for="severity">Fire Severity:</label>
+
+        <select id="severity">
+            <option value="LOW">Low</option>
+            <option value="MEDIUM">Medium</option>
+            <option value="HIGH">High</option>
+        </select>
+
+        <br><br>
+
+        <button onclick="reportFire()">
+            🚨 REPORT FIRE
+        </button>
+        
+<div id="reportResult" style="display:none; margin-top:20px;">
+    <h3>✅ Fire Report Submitted!</h3>
+    <p>Your Request ID:</p>
+
+    <input type="text" id="generatedRequestId" readonly
+           style="width:90%; padding:10px;">
+
+    <br><br>
+
+    <button onclick="copyRequestId()">📋 COPY ID</button>
+
+    <a href="tracking.html">
+        <button type="button">TRACK REQUEST</button>
+    </a>
+
+    <p id="copyMessage"></p>
+</div>
+
+    </div>
+
+    <script type="module" src="requester.js"></script>
+</body>
+</html>
