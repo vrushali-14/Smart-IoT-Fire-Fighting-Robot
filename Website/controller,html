@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fire Robot Controller</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+    <h1>🔥 Fire Robot Controller</h1>
+
+    <div style="text-align:right; margin:15px;">
+    <span id="controllerEmail"></span>
+    <button onclick="logoutController()">LOGOUT</button>
+    <button id="enableNotifications">
+    🔔 ENABLE NOTIFICATIONS
+</button>
+    </div>
+
+    <div class="box">
+        <h2>Incoming Fire Requests</h2>
+        <p id="loading">Loading requests...</p>
+        <div id="requests"></div>
+        <h2>📍 Selected Fire Location</h2>
+        <div id="controllerMap"></div>
+    </div>
+
+    <div class="box">
+        <h2>Mission Control</h2>
+
+        <p id="missionStatus">No mission selected</p>
+
+        <button onclick="startRobot()">
+            START ROBOT
+        </button>
+
+        <button onclick="stopRobot()">
+            EMERGENCY STOP
+        </button>
+    </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script type="module" src="controller.js"></script>
+</body>
+</html>
